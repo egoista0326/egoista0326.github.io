@@ -17,9 +17,10 @@ export const dexgoCard = {
   equalNote: 'Equal contribution',
   /** The project page: an absolute path on this domain, served by the egoista0326/dexgo repository. */
   href: '/dexgo/',
-  /** Paper and code links; an empty `href` shows a muted "soon" chip on the card (owner). */
+  /** Paper and code links; an empty `href` shows a muted "soon" chip on the card (owner). Paper is the arXiv page, as on
+   *  the project page. */
   links: [
-    { label: 'Paper', href: '' },
+    { label: 'Paper', href: 'https://arxiv.org/abs/2611.36195' },
     { label: 'Code', href: '' }
   ]
 };
