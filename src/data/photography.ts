@@ -110,16 +110,16 @@ export const photographyNews = [
 
 /** Selected Works on `/photography/` and `/photography/selected/[slug]/`, in display order. */
 export const photographySelectedWorkSlugs = [
+  'dsc-2583',
+  'zurich-yellow-facade',
+  'tallinn-wires',
   'dsc-8596',
   'dsc-0046',
   'dsc-3179',
-  'dsc-2583',
   'dsc-8652',
   'dsc-0430',
   'nursing-home-chair',
-  'tallinn-wires',
-  'riga-seagulls',
-  'zurich-yellow-facade'
+  'riga-seagulls'
 ] as const;
 
 /** Projects: `photoSlugs` sets the gallery order and the Previous/Next order. */
